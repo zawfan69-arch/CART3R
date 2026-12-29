@@ -1,4 +1,6 @@
-name: Build CART3R
+name: CART3R Build
+
+on: [push, workflow_dispatch]
 
 on:
   workflow_dispatch:
