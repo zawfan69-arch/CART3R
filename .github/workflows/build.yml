@@ -1,9 +1,11 @@
 name: CART3R Build
 
+on: [push, workflow_dispatch]
+
 on:
+  workflow_dispatch:
   push:
     branches: [ main ]
-  workflow_dispatch:
 
 jobs:
   build:
